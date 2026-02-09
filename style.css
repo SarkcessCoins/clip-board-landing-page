@@ -1,0 +1,230 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+display: flex;
+flex-direction: column;
+justify-content: center;
+
+
+}
+header{
+    height: 100svh;
+}
+
+   
+.hero-logo{
+    height: 35%;
+
+}
+
+.hero-img{
+   background-image: url(images/bg-header-mobile.png);
+   width: 100%;
+   background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50svh
+  
+   
+    
+ 
+}
+.hero-intro{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 2em;
+}
+/* style all p elements */
+p{
+ color: rgb(89, 89, 89);
+    font-weight: bold;
+    padding-top: 1em;
+    line-height: 1.5;
+    letter-spacing: normal;
+}
+
+.Download-btns{
+    margin-top: 2em;
+}
+.hero-intro  button{
+    margin-top: 1em;
+    border-style: none;
+    width: 23em;
+    padding: 1.5em;
+    font-size: 1rem;
+    border-radius: 2em;
+   
+}
+
+button a{
+    text-decoration: none;
+    color: white;
+    font-weight: bolder;
+    
+   
+}
+.ios-btn{
+    background-color: hsl(171, 66%, 44%);
+  
+    
+}
+.mac-btn{
+    background-color: hsl(233, 100%, 69%);
+}
+.container{
+    padding: 2em;
+}
+.section-1{
+    text-align: center;
+    padding: 3em;
+    
+}
+
+.computer-img{
+  width: 100%;
+  margin-top: 3em;
+  margin-bottom: 3em;
+}
+.section-2 {
+    padding: 2em;
+    text-align: center;
+    
+}
+.section-2 h2{
+  margin-top: 1.5em;
+}
+
+.section-3{
+    text-align: center;
+    padding: 2em;
+}
+.section-3 img{
+    width: 100%;
+    margin-top: 4em;
+    margin-bottom: 4em;
+}
+.section-4{
+    text-align: center;
+  
+}
+.section-4 article{
+ padding: 2em;
+
+}
+.section-4 img{
+    padding-bottom: 2em;
+}
+
+.section-5{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2em;
+    margin-top: 4em;
+    margin-bottom: 4em;
+
+  
+}
+.section-6{
+     display: flex;
+    flex-direction: column;
+   align-items: center;
+   text-align: center;
+
+}
+.section-6 button{
+    margin-top: 1em;
+    border-style: none;
+    width: 23em;
+    padding: 1.5em;
+   font-size: 1rem;
+    border-radius: 2em;
+}
+
+footer{
+   background-color: hsl(210, 3%, 87%);
+    text-align: center;
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    padding: 3em;
+    margin-top: 4em;
+}
+footer a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    padding: 1em;
+    
+}
+/* change all link  color on the footer contacts when hovered on*/
+.contact-options a:hover{
+  color: hsl(171, 66%, 44%);
+}
+
+footer .footer-logo{
+   width:  60px;
+    margin-bottom: 2em;
+}
+.socials{
+    margin-top: 2em;
+    display: flex;
+    
+}
+@media (min-width: 810px) {
+   .Download-btns{
+    display: flex;
+   justify-content: center;
+    gap: 2em;
+   
+}
+   
+
+}
+
+@media (min-width: 1100px) {
+    .hero-img{
+    background-image: url(images/bg-header-desktop.png);
+
+}
+
+.section-2{
+    display: flex;
+    
+ 
+}
+.section-2 article{
+padding: 3em;
+
+}
+.section-4 {
+    display: flex;
+    
+}
+.section-5{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    padding: 4em;
+    gap: 5em;
+}
+footer{
+   display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.contact-options{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+
+}
+}
