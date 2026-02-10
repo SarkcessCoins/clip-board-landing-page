@@ -9,6 +9,8 @@ body{
 display: flex;
 flex-direction: column;
 justify-content: center;
+width: 100%;
+max-width: 100svw;
 
 
 }
@@ -17,12 +19,14 @@ h1,h2{
     font-size: 600;
 }
 header{
-    height: 100svh;
+   max-width: 100svw;
+    width: 100%;
 }
 
    
 .hero-logo{
-    height: 35%;
+    max-width: 10em;
+    width: 100%;
 
 }
 
@@ -59,10 +63,11 @@ p{
 .Download-btns{
     margin-top: 2em;
 }
-.hero-intro  button{
+/*.hero-intro*/  button{
     margin-top: 1em;
     border-style: none;
-    width: 23em;
+    width: 100%;
+    max-width: 22em;
     padding: 1.5em;
     font-size: 1rem;
     border-radius: 2em;
@@ -85,11 +90,16 @@ button a{
     background-color: hsl(233, 100%, 69%);
 }
 .container{
-    padding: 2em;
+  display: flex;
+  flex-direction: column;
+  padding: 2em;
+  align-items: center; 
+  width: 100%;
 }
 .section-1{
     text-align: center;
     padding: 3em;
+   
     
 }
 
@@ -139,25 +149,27 @@ button a{
   
 }
 .section-6{
-     display: flex;
-    flex-direction: column;
+  display: flex;
+  flex-direction: column;
    align-items: center;
    text-align: center;
 
 }
-.section-6 button{
+/*.section-6 button{
     margin-top: 1em;
     border-style: none;
-    width: 23em;
+    width: 100%;
+    max-width: 22em;
     padding: 1.5em;
    font-size: 1rem;
     border-radius: 2em;
-}
+}*/
 
 footer{
    background-color: hsl(210, 3%, 87%);
     text-align: center;
     display: flex;
+     max-width: 100svw;
     width: 100%;
     flex-direction: column;
     align-items: center;
@@ -175,19 +187,29 @@ footer a{
 .contact-options a:hover{
   color: hsl(171, 66%, 44%);
 }
+.contact-options{
+    display: flex;
+    flex-direction: column;
+}
 
 footer .footer-logo{
-   width:  60px;
+    width:  100%;
+    max-width: 30px;
     margin-bottom: 2em;
 }
 .socials{
-    margin-top: 2em;
     display: flex;
+    margin-top: 2em;
+    /*display: flex;
+    flex-direction: column;
+    align-items: center;*/
     
 }
-@media (min-width: 810px) {
+@media (min-width: 610px) {
    .Download-btns{
     display: flex;
+    width: 100%;
+    max-width: 40em;
    justify-content: center;
     gap: 2em;
    
